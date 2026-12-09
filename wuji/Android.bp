@@ -1,0 +1,20 @@
+//
+// Automatically generated file. DO NOT MODIFY
+//
+
+soong_namespace {
+}
+
+android_app_import {
+    name: "ZuiCamera",
+    owner: "lenovo",
+    apk: "proprietary/system/priv-app/ZuiCamera/ZuiCamera.apk",
+    overrides: [
+        "Aperture",
+    ],
+    certificate: "platform",
+    dex_preopt: {
+        enabled: false,
+    },
+    privileged: true,
+}
